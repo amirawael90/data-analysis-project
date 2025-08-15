@@ -1,0 +1,15 @@
+# 📊 Data Analysis & Machine Learning Project
+
+## 📌 Overview
+This project demonstrates a full data analysis pipeline using Python, starting from raw data preprocessing to applying Machine Learning models for prediction.  
+It showcases skills in data cleaning, exploratory analysis, visualization, and model evaluation.
+
+---
+
+## 🛠 Tools & Libraries
+- *Python 3.x*
+- *Pandas* – Data manipulation
+- *NumPy* – Numerical computations
+- *Matplotlib & Seaborn* – Data visualization
+- *Scikit-learn* – Machine Learning models
+
